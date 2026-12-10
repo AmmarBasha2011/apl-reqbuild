@@ -3,7 +3,7 @@
  "package": "reqbuild",
  "version": "1.0.0",
  "title": "مكتبة reqbuild للغة APL",
- "description": "مكتبة reqbuild للغة APL. كلمات عربية للغة APL تلف حزمة reqbuild.",
+ "description": "بناء ملف المتطلبات من الشيفرة بأسماء عربية: المسح والحلّ.",
  "entry": "reqbuild_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
